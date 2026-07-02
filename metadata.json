@@ -1,0 +1,6 @@
+{
+  "name": "KachaMal Hisab",
+  "description": "একটি সম্পূর্ণ অফলাইন কাঁচামাল ব্যবসার হিসাব রাখার মোবাইল অ্যাপ্লিকেশন।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
